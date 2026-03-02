@@ -1,0 +1,251 @@
+@import 'animations.css';
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+#sidemenu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 17vw;
+    height: 100vh;
+    background-color:  #EBE3DB;
+    transition: width 0.3s ease;
+}
+
+#main-content {
+    margin-left: 19vw;
+    width: 80vw;
+    background-color: #F1EDE6;
+    z-index: 2;
+    transition: margin-left 0.3s ease;
+}
+
+#menu-line, #contact-line {
+    margin-top: -1vw;
+    width: 5vw;
+    height: 0.3vw;
+}
+
+#title{
+    font-size: 1.2vw;
+}
+
+    #title span {
+        color: var(--secondary-color);
+        font-weight: 400;
+    }
+
+#title-line {
+    width: 100%;
+    height: 0.3vw;
+    background-color: var(--tertiary-color);
+}
+
+#title-icons {
+    font-size: 1.2vw;
+    column-gap: 1.5vw;
+    color: var(--primary-color);
+    align-items: center; 
+    justify-content: center;
+}
+
+#hero-left {
+    width: 55vw;
+    padding-right: 2vw;
+    justify-content: center;
+}
+
+    #hero-left p{
+        text-wrap: wrap;
+        font-family: "Poppins";
+        word-spacing: 0.5vw;
+        line-height: 2.3vw;
+        font-size: 1.2vw;
+    }
+
+#hero-img {
+    padding-block: 6vw;
+    width: auto;
+    position: relative;
+}
+
+    #hero-img img {
+        width: 100%;
+        border-radius: 0.5vw;
+        position: relative;
+        z-index: 2;
+        border-radius: 50%;
+    }
+
+.blob-background {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 80%;
+    background-color: var(--tertiary-color);
+    opacity: 0.2;
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    z-index: 1;
+    animation: blob-animation 8s ease-in-out infinite;
+}
+
+#myServices, #myCV {
+    margin-top: 2rem;
+    font-family: "Timew New Roman";
+    width: 12vw;
+    font-size: 1.2vw;
+    color: var(--tertiary-color);
+    padding-block: 0.8vw;
+    font-weight: bold;
+    background-color: transparent;
+    border: 0.15rem solid var(--tertiary-color);
+    cursor: pointer;
+}
+
+    #myServices:hover {
+        background-color: #a67d4510;
+    }
+
+#myCV {
+    width: 96%;
+    color: white;
+    background-color: var(--tertiary-color);
+    
+}
+
+#skills {
+    row-gap: 6vw;
+    column-gap: 5vw;
+    padding-bottom: 5vw;
+}
+
+  
+
+@media only screen and (max-width: 768px) {    
+    #main-content {
+        width: 100vw;
+    }
+
+    #sidemenu {
+        visibility: hidden;
+        width: 40vw;
+    }
+
+    #menu-line, #contact-line {
+        margin-top: -2vw;
+        width: 15vw;
+        height: 0.8vw;
+    }
+    
+    #title{
+        font-size: 2.2vw;
+    }
+    
+        #title span {
+            color: var(--secondary-color);
+            font-weight: 400;
+        }
+    
+    #title-line {
+        width: 100%;
+        height: 0.3vw;
+        background-color: var(--tertiary-color);
+    }
+    
+    #title-icons {
+        visibility: hidden;
+    }
+
+    #home {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    
+    #hero-left {
+        width: 100%;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+        #hero-left p{
+            text-wrap: wrap;
+            text-align: center;
+            font-family: "Poppins";
+            word-spacing: 0.5vw;
+            line-height: 6vw;
+            font-size: 3vw;
+        }
+    
+    #hero-img {
+        padding-block: 6vw;
+        width: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+    
+        #hero-img img {
+            width: 80%;
+            border-radius: 0.5vw;
+            position: relative;
+            z-index: 2;
+            border-radius: 50%;
+        }
+    
+    .blob-background {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        height: 80%;
+        background-color: var(--tertiary-color);
+        opacity: 0.2;
+        border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+        z-index: 1;
+        animation: blob-animation 8s ease-in-out infinite;
+    }
+    
+    #myServices, #myCV {
+        margin-top: 2vw;
+        font-family: "Timew New Roman";
+        width: 30vw;
+        font-size: 3vw;
+        color: var(--tertiary-color);
+        padding-block: 2vw;
+        font-weight: bold;
+        background-color: transparent;
+        border: 0.15rem solid var(--tertiary-color);
+        cursor: pointer;
+        margin-bottom: 5vw;
+    }
+    
+        #myServices:hover {
+            background-color: #a67d4510;
+        }
+
+    #myCV {
+        width: 90%;
+        color: white;
+        background-color: var(--tertiary-color);    
+    }
+    
+    #skills {
+        row-gap: 6vw;
+        column-gap: 5vw;
+        padding-block: 5vw;
+    }
+}
+
+

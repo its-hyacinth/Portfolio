@@ -1,0 +1,162 @@
+/* General animations */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes slideIn {
+    from { transform: translateX(-50px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+
+  @keyframes blob-animation {
+    0% {
+        border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    }
+    33% {
+        border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%;
+    }
+    66% {
+        border-radius: 30% 70% 60% 40% / 50% 60% 40% 50%;
+    }
+    100% {
+        border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    }
+}
+
+@keyframes moveSlideshow {
+    0% {
+      transform: translateX(0);
+    }
+    25% {
+      transform: translateX(-25%);
+    }
+    50% {
+      transform: translateX(-50%);
+    }
+    75% {
+      transform: translateX(-75%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+  
+  /* Animate elements when they come into view */
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+  
+  .animate-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  /* Specific animations for different elements */
+
+  .experience-item {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.experience-item.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+    animation: fadeIn 0.6s ease-out;
+}
+
+  #hero.is-visible {
+    animation: fadeIn 0.8s ease-out;
+  }
+  
+  #about.is-visible {
+    animation: slideIn 0.8s ease-out;
+  }
+  
+  #services.is-visible {
+    animation: fadeIn 0.8s ease-out;
+  }
+  
+  #testimonials.is-visible {
+    animation: slideIn 0.8s ease-out;
+  }
+  
+  .skill-container.is-visible,
+  .service-container.is-visible,
+  .testimonial-card.is-visible {
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  /* Smooth transitions for hover effects */
+  .skill-icon-container, .service-container img, .testimonial-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .skill-icon-container:hover, .service-container img:hover, .testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Smooth scroll behavior */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Animate menu items */
+  .menu a, .contact-info a {
+    position: relative;
+    transition: color 0.3s ease;
+  }
+  
+  .menu a::after, .contact-info a::after{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--tertiary-color);
+    transition: width 0.3s ease;
+  }
+  
+  .menu a:hover::after, .contact-info a:hover::after {
+    width: 100%;
+  }
+
+  
+  /* Animate services */
+  .service-container {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  .service-container:hover {
+    transform: scale(1.05);
+    background-color: rgba(203, 173, 141, 0.1);
+  }
+  
+  /* Animate testimonial cards */
+  .testimonial-card {
+    transition: transform 0.3s ease;
+  }
+  
+  .testimonial-card:hover {
+    transform: translateY(-10px);
+  }
+
+  #hero, #about, #services, #testimonials {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+  
+  #hero.is-visible, #about.is-visible, #services.is-visible, #testimonials.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyacinth Portfolio</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="class.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+    <!-- Hero page/home
+    About Me
+    Skills
+    Services
+    Portfolio/Projects
+    Testimonials
+    Contact -->
+
+    <div class="flex-row" id="main">
+        <div class="flex-col content-between pad" id="sidemenu">
+            <div>
+                <p class="text-s-medium text-primary text-w-bold">Menu</p>
+                <div class="bg-tertiary" id="menu-line"></div>
+                <ul class="menu">
+                    <li><a href="#hero">Homepage</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                </ul>
+            </div>
+            <div class="get-in-touch">
+                <p class="text-s-medium text-primary text-w-bold">Get in touch</p>
+                <div class="bg-tertiary" id="contact-line"></div>
+                <ul class="contact-info">
+                    <li>
+                        <a href="mailto:hyacinthmarieardimer@gmail.com">
+                            <i class="bi bi-envelope"></i> hyacinthmarieardimer
+                        </a>
+                      </li>                      
+                      <li>
+                        <a href="tel:+639622020517">
+                            <i class="bi bi-telephone"></i> +63 962 202 0517
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://facebook.com/itsnot.hyacinth" target="_blank" style="text-decoration: none; color: inherit;">
+                            <i class="bi bi-facebook"></i>
+                            itsnot.hyacinth
+                        </a>
+                    </li>
+                </ul>
+                <a href="assets/Curriculum Vitae.pdf" download="My_CV.pdf">
+                    <button id="myCV">Download CV</button>
+                </a>
+            </div>
+        </div>
+        <div class="flex-col" id="main-content">
+            <div class="burger-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div id="hero" class="flex-col pad-5 animate-on-scroll">
+                <div class="flex-row content-between">
+                    <p class="text-primary text-w-bold" id="title">HYACINTH MARIE ARDIMER: <span>Your Partner in Business Efficiency</span></p>
+                </div>
+                <div id="title-line"></div>
+                <div class="flex-row" id="home">
+                    <div class="flex-col" id="hero-left">
+                        <span id="typed"></span>
+                        <div id="typed-strings">
+                            <span class="typewrite semi-title" data-period="2000" data-type='[ "Reliable.", "Efficient.", "Organized.", "I&#8217;m Hyacinth Marie Ardimer.", "General Executive Assistant." ]'>
+                                <span class="wrap"></span>
+                            </span>
+                        </div>
+                        <p>I empower businesses to succeed by providing efficient and effective General Executive Assistant support. I manage schedules, data, and client communication, ensuring seamless operations tailored to your needs. Let's achieve more together!</p>
+                        <button id="myServices" class="my-services-btn">My Services</button>
+                    </div>
+                    <div id="hero-img">
+                        <div class="blob-background"></div>
+                        <img src="assets/pic10.png" class="yellow-hue" alt="Hyacinth Marie Ardimer">
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="divider"></div> -->
+            <div id="about" class="flex-col pad-5 animate-on-scroll">
+                <div class="flex-row content-between">
+                    <p class="text-primary text-w-bold" id="title">ABOUT <span>My Experiences and Skills</span></p>
+                </div>
+                <div id="title-line"></div>
+                <div class="experience-item">
+                    <h3 class="company-name">Tchoi Financials</h3>
+                    <p class="position">Executive Assistant <span>|</span> April 2024 - Present</p>                
+                    <!-- Responsibilities Section -->
+                    <div class="section-title">
+                        <h4>Accomplishments</h4>
+                        <div class="scroll-buttons">
+                            <button class="prev"><i class="bi bi-arrow-left"></i></button>
+                            <button class="next"><i class="bi bi-arrow-right"></i></button>
+                        </div>
+                    </div>
+                
+                    <div class="cards-container responsibilities-container">
+                        <div class="card">
+                            <div class="icon-container">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <div class="card-content">
+                                <h5>Managed Client Emails</h5>
+                                <p>Coordinated communication for the financial team.</p>
+                            </div>
+                        </div>
+                
+                        <div class="card">
+                            <div class="icon-container">
+                                <i class="bi bi-calendar"></i>
+                            </div>
+                            <div class="card-content">
+                                <h5>Calendar Management</h5>
+                                <p>Handled scheduling and calendar management for executive staff.</p>
+                            </div>
+                        </div>
+                
+                        <div class="card">
+                            <div class="icon-container">
+                                <i class="bi bi-file-earmark-text"></i>
+                            </div>
+                            <div class="card-content">
+                                <h5>Data Entry & Reports</h5>
+                                <p>Managed financial reports and documents.</p>
+                            </div>
+                        </div>
+                
+                        <div class="card">
+                            <div class="icon-container">
+                                <i class="bi bi-sliders"></i>
+                            </div>
+                            <div class="card-content">
+                                <h5>Presentation Support</h5>
+                                <p>Assisted in preparing presentations for clients and internal meetings.</p>
+                            </div>
+                        </div>
+                
+                        <div class="card">
+                            <div class="icon-container">
+                                <i class="bi bi-trello"></i>
+                            </div>
+                            <div class="card-content">
+                                <h5>Project Management</h5>
+                                <p>Supported project management tasks using software like Trello.</p>
+                            </div>
+                        </div>
+                
+                        <div class="card">
+                            <div class="icon-container">
+                                <i class="bi bi-lock"></i>
+                            </div>
+                            <div class="card-content">
+                                <h5>Data Security</h5>
+                                <p>Maintained confidentiality and supported data security protocols.</p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="icon-container">
+                                <i class="bi bi-check-circle"></i>
+                            </div>
+                            <div class="card-content">
+                                <h5>Streamlined Scheduling</h5>
+                                <p>Reduced missed meetings by 40%.</p>
+                            </div>
+                        </div>
+                
+                        <div class="card">
+                            <div class="icon-container">
+                                <i class="bi bi-chat-dots"></i>
+                            </div>
+                            <div class="card-content">
+                                <h5>Improved Communication</h5>
+                                <p>Reduced response time by 30%.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>                                     
+                <div class="section-title">
+                    <h4>Technical Skills</h4>
+                </div>
+                <div class="flex-row flex-wrap content-between" id="skills">
+                    <div class="flex-row skill-container animate-on-scroll">
+                        <div class="skill-icon-container"><i class="bi bi-microsoft skill-icon"></i></div>
+                        <div class="flex-col">
+                            <p class="text-s-medium text-primary text-w-bold">Microsoft Office</p>
+                            <p class="text-desc">Suite of productivity tools including Word, Excel, and PowerPoint for document creation, data analysis, and presentations.</p>
+                        </div>
+                    </div>
+                    <div class="flex-row skill-container animate-on-scroll">
+                        <div class="skill-icon-container"><i class="bi bi-google skill-icon"></i></div>
+                        <div class="flex-col">
+                            <p class="text-s-medium text-primary text-w-bold">Google Suite</p>
+                            <p class="text-desc">Cloud-based collaboration tools including Docs, Sheets, and Calendar for real-time teamwork and scheduling.</p>
+                        </div>
+                    </div>
+                    <div class="flex-row skill-container animate-on-scroll">
+                        <div class="skill-icon-container"><i class="bi bi-people-fill skill-icon"></i></div>
+                        <div class="flex-col">
+                            <p class="text-s-medium text-primary text-w-bold">CRM Systems</p>
+                            <p class="text-desc">Customer Relationship Management tools like Wealthbox, Apollo, and HubSpot for managing client interactions and data.</p>
+                        </div>
+                    </div>
+                    <div class="flex-row skill-container animate-on-scroll">
+                        <div class="skill-icon-container"><i class="bi bi-kanban skill-icon"></i></div>
+                        <div class="flex-col">
+                            <p class="text-s-medium text-primary text-w-bold">Project Management Tools</p>
+                            <p class="text-desc">Platforms like Trello for organizing tasks, tracking progress, and collaborating on projects efficiently.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- <div class="divider"></div> -->
+            <div id="services" class="flex-col pad-5 animate-on-scroll">
+                <div class="flex-row content-between">
+                    <p class="text-primary text-w-bold" id="title">SERVICES <span>What I Offer</span></p>
+                </div>
+                <div id="title-line"></div>
+                <div class="flex-row flex-wrap service">
+                    <div class="flex-col service-container border-right border-bottom align-left animate-on-scroll">
+                        <img src="assets/email.jpg" class="yellow-hue">
+                        <p class="text-s-medium text-primary text-w-bold">Email Marketing</p>
+                        <p class="text-desc">Elevate your brand's reach. Craft compelling email campaigns that drive engagement, boost conversions, and nurture customer relationships.</p>
+                    </div>
+                    <div class="flex-col service-container border-left border-bottom align-right animate-on-scroll">
+                        <img src="assets/data.jpg" class="yellow-hue">
+                        <p class="text-s-medium text-primary text-w-bold">Data Analysis</p>
+                        <p class="text-desc">Uncover actionable insights. Transform raw data into meaningful information to optimize strategies, make informed decisions, and achieve business goals.</p>
+                    </div>
+                    <div class="flex-col service-container border-right border-top align-left animate-on-scroll">
+                        <img src="assets/financial.jpg" class="yellow-hue  mt-3">
+                        <p class="text-s-medium text-primary text-w-bold">Financial Analysis</p>
+                        <p class="text-desc">Gain financial clarity. Analyze financial data to assess performance, identify trends, and provide strategic recommendations for sustainable growth.</p>
+                    </div>
+                    <div class="flex-col service-container align-right border-top border-left animate-on-scroll">
+                        <img src="assets/crm.jpg" class="yellow-hue">
+                        <p class="text-s-medium text-primary text-w-bold">Customer Relationship Management</p>
+                        <p class="text-desc">Empower your customer relationships. Implement robust CRM solutions to streamline processes, enhance customer satisfaction, and drive revenue.</p>
+                    </div>
+                </div>
+            </div>
+            <div id="testimonials" class="flex-col pad-5 animate-on-scroll">
+                <div class="flex-row content-between">
+                    <p class="text-primary text-w-bold" id="title">TESTIMONIALS <span>What My Clients Say</span></p>
+                </div>
+                <div id="title-line"></div>
+                <div class="slide-container">
+                    <ul class="slides">
+                        <li>
+                            <div class="testimonial-card animate-on-scroll">
+                                <i class="bi bi-quote quote-icon"></i>
+                                <p class="testimonial-text">Their email marketing campaigns have been a game-changer for our business. We've seen a significant increase in customer engagement and sales. Their team is highly skilled and always delivers exceptional results.</p>
+                                <div class="author-info inverted-corner">
+                                    <div class="author-details">
+                                        <p class="author-name">Ethan Delgado</p>
+                                        <p class="author-handle">Email Marketing</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="testimonial-card animate-on-scroll">
+                                <i class="bi bi-quote quote-icon"></i>
+                                <p class="testimonial-text">The data analysis team provided us with valuable insights that helped us make informed decisions. Their reports were clear, concise, and easy to understand. We're grateful for their expertise.</p>
+                                <div class="author-info inverted-corner">
+                                    <div class="author-details">
+                                        <p class="author-name">Sophia Bennett</p>
+                                        <p class="author-handle">Data Analysis</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="testimonial-card animate-on-scroll">
+                                <i class="bi bi-quote quote-icon"></i>
+                                <p class="testimonial-text">The financial analysis team helped us streamline our operations and improve our bottom line. Their in-depth analysis and recommendations were spot on. We're confident in our financial future with their guidance.</p>
+                                <div class="author-info inverted-corner">
+                                    <div class="author-details">
+                                        <p class="author-name">Liam Torres</p>
+                                        <p class="author-handle">Financial Analysis</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="testimonial-card animate-on-scroll">
+                                <i class="bi bi-quote quote-icon"></i>
+                                <p class="testimonial-text">Implementing a CRM system has transformed our customer relationship management. It's helped us improve customer satisfaction, increase sales, and streamline our processes. The team was incredibly helpful during the implementation process.</p>
+                                <div class="author-info inverted-corner">
+                                    <div class="author-details">
+                                        <p class="author-name">Ava Montgomery</p>
+                                        <p class="author-handle">CRM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
